@@ -9,6 +9,7 @@ predFC.DGEList <- function(y,design,prior.count=0.125,offset=NULL,dispersion=NUL
 		dispersion <- 0
 		message("dispersion set to zero")
 	}
+	if(is.null(weights)) weights <- y$weights
 	predFC.default(y=y$counts,design=design,prior.count=prior.count,offset=offset,dispersion=dispersion,weights=weights,...)
 }
 
